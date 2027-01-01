@@ -13,7 +13,7 @@ Compressed bitmaps (bitsets) in Rust, in the [EWAH format](https://github.com/le
 
 You need Rust 1.85 or better.
 
-    cargo add --git https://github.com/lemire/rsewah
+    cargo add rsewah
 
 ## Usage
 
@@ -44,7 +44,7 @@ fn main() {
 | Combine (returns a new bitmap) | `&`, `\|`, `^`, `-`, `!`, on references |
 | Store | `write_to`, `read_from`, `to_bytes`, `from_bytes` |
 
-Run `cargo doc --open` for the documentation.
+See the [documentation](https://docs.rs/rsewah).
 
 ### Good to know
 
