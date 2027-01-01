@@ -1,0 +1,28 @@
+[package]
+name = "rsewah"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Compressed bitmaps (bitsets) in the 32-bit and 64-bit EWAH formats"
+license = "Apache-2.0"
+repository = "https://github.com/lemire/rsewah"
+keywords = ["bitmap", "bitset", "compression", "ewah"]
+categories = ["compression", "data-structures"]
+exclude = [".github"]
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = "1"
+
+[[bench]]
+name = "operations"
+harness = false
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+# The tests are slow without optimizations. Overflow checks stay enabled.
+[profile.test]
+opt-level = 2
