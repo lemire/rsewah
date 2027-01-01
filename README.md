@@ -68,7 +68,18 @@ that led to it. The [specification](https://github.com/lemire/ewah_format) has t
 test vectors are part of the tests of this library. Bitmaps written by older libraries may not
 be in that form: they are converted when you read them.
 
-See also [goewah](https://github.com/lemire/goewah), a similar library in Go.
+## Other implementations
+
+EWAH is also available in other languages:
+
+- C++: [EWAHBoolArray](https://github.com/lemire/EWAHBoolArray)
+- C: [cewah](https://github.com/lemire/cewah)
+- Java: [JavaEWAH](https://github.com/lemire/javaewah)
+- C#: [CSharpEWAH](https://github.com/lemire/csharpewah)
+- Go: [goewah](https://github.com/lemire/goewah)
+- Python: [pyewah](https://github.com/lemire/pyewah)
+
+The format is specified at [ewah_format](https://github.com/lemire/ewah_format), with test vectors.
 
 ## Testing
 
